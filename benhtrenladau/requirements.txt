@@ -1,0 +1,17 @@
+# --- Core AI/ML ---
+tensorflow>=2.17.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+scikit-learn>=1.0.0
+pillow>=8.0.0
+
+# --- Flask app ---
+flask>=2.0.0
+werkzeug>=2.0.0
+
+# --- Utilities ---
+tqdm>=4.50.0
+
+# --- Visualization (nếu có vẽ đồ thị) ---
+matplotlib>=3.5.0
+seaborn>=0.11.0
